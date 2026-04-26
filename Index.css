@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: url('Imagenes/inicio.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+.top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+    z-index: 10;
+
+    
+    animation: slideDown 1s ease forwards;
+}
+
+
+.top-bar h1 {
+    font-size: 30px;
+}
+
+
+nav {
+    display: flex;
+    margin-left: 40px;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+.overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.overlay h2 span {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 15px 40px;
+    border-radius: 30px;
+    margin: 10px;
+    font-size: 70px;
+    font-weight: 300;
+
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+}
+
+.overlay h2 span:nth-child(1) {
+    animation-delay: 0.3s;
+}
+.overlay h2 span:nth-child(3) {
+    animation-delay: 0.6s;
+}
+.overlay h2 span:nth-child(5) {
+    animation-delay: 0.9s;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 35px;
+    background: #00bcd4;
+    color: black;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    transition: 0.3s;
+
+    opacity: 0;
+    animation: fadeUp 1s ease forwards;
+    animation-delay: 1.2s;
+}
+
+.btn:hover {
+    background: #0097a7;
+    color: white;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

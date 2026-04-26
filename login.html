@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - SmartZone MX</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>SmartZone MX</h1>
+
+    <div class="tabs">
+        <button onclick="mostrarLogin()">Iniciar Sesión</button>
+        <button onclick="mostrarRegistro()">Crear Cuenta</button>
+    </div>
+
+    <div id="login">
+        <input type="text" id="loginUser" placeholder="Usuario">
+        <input type="password" id="loginPass" placeholder="Contraseña">
+        <button onclick="iniciarSesion()">Entrar</button>
+    </div>
+
+    <div id="registro" style="display:none;">
+        <input type="text" id="regUser" placeholder="Usuario">
+        <input type="password" id="regPass" placeholder="Contraseña">
+        <button onclick="registrar()">Crear cuenta</button>
+    </div>
+
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

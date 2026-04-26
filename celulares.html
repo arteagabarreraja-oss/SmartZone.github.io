@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Celulares - SmartZone MX</title>
+    <link rel="stylesheet" href="celulares.css">
+</head>
+<body>
+
+<section class="hero">
+    <h1>SmartZone MX</h1>
+
+    <div class="botones">
+        <a href="fundas.html">Fundas</a>
+        <a href="acce.html">Accesorios</a>
+    </div>
+</section>
+
+<section class="productos">
+    <h2>Celulares</h2>
+
+    <div class="contenedor">
+
+        <div class="card">
+            <div class="carousel">
+                <button class="prev">&#10094;</button>
+                <img src="celulares/iphone1.jpg" class="img-producto">
+                <img src="celulares/iphone2.webp" class="img-producto">
+                <button class="next">&#10095;</button>
+            </div>
+            <p class="nombre">iPhone 16</p>
+            <p class="desc">Gran rendimiento, cámara mejorada y diseño elegante.</p>
+            <p class="precio">$19,999</p>
+
+            <button class="btn"
+            onclick="agregar('iPhone 16', 19999, this.closest('.card').querySelector('.img-producto'))">
+            Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="carousel">
+                <button class="prev">&#10094;</button>
+                <img src="celulares/s1.jpg" class="img-producto">
+                <img src="celulares/s2.jpg" class="img-producto">
+                <button class="next">&#10095;</button>
+            </div>
+            <p class="nombre">Samsung S25 Ultra</p>
+            <p class="desc">Pantalla premium y potencia extrema.</p>
+            <p class="precio">$24,999</p>
+
+            <button class="btn"
+            onclick="agregar('Samsung S25 Ultra', 24999, this.closest('.card').querySelector('.img-producto'))">
+            Comprar
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="carousel">
+                <button class="prev">&#10094;</button>
+                <img src="celulares/p1.png" class="img-producto">
+                <img src="celulares/p2.webp" class="img-producto">
+                <button class="next">&#10095;</button>
+            </div>
+            <p class="nombre">Huawei Pura 80</p>
+            <p class="desc">Gran batería y excelente cámara.</p>
+            <p class="precio">$14,999</p>
+
+            <button class="btn"
+            onclick="agregar('Huawei Pura 80', 14999, this.closest('.card').querySelector('.img-producto'))">
+            Comprar
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="footer">
+    <div class="footer-left">
+        <p>
+            Si tienes dudas o necesitas ayuda, no dudes en contactarnos por mensaje, llamada o en tienda.
+        </p>
+    </div>
+
+    <div class="footer-right">
+        <h4>WhatsApp</h4>
+        <a href="https://wa.me/527731035285" target="_blank">+52 7731035285</a>
+
+        <h4>Correo electrónico</h4>
+        <a href="mailto:arteagabarrera@gmail.com">arteagabarrera@gmail.com</a>
+
+        <h4>Tienda física</h4>
+
+        <iframe 
+            src="https://www.google.com/maps?q=Universidad+Tecnológica+de+Tula-Tepeji&output=embed"
+            width="250" 
+            height="150" 
+            style="border:0; border-radius:10px; margin-top:10px;">
+        </iframe>
+    </div>
+</section>
+
+<div class="carrito-icono" id="iconoCarrito" onclick="toggleCarrito()">
+    🛒 <span id="contador">0</span>
+</div>
+
+<div class="carrito" id="carrito">
+    <h2>Carrito</h2>
+    <div id="items"></div>
+    <p class="total">Total: $<span id="total">0</span></p>
+    <button onclick="vaciarCarrito()" class="btn">Vaciar</button>
+</div>
+
+<script src="celulares.js"></script>
+</body>
+</html>

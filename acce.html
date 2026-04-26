@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Accesorios - SmartZone MX</title>
+    <link rel="stylesheet" href="acce.css">
+</head>
+<body>
+
+<section class="hero">
+    <h1>SmartZone MX</h1>
+
+    <div class="botones">
+        <a href="celulares.html">Celulares</a>
+        <a href="fundas.html">Fundas</a>
+    </div>
+</section>
+
+<section class="productos">
+    <h2>Accesorios compatibles</h2>
+
+    <div class="contenedor" id="contenedorAccesorios">
+    </div>
+</section>
+
+<section class="footer">
+    <div class="footer-left">
+        <p>
+            Si tienes dudas o necesitas ayuda, no dudes en contactarnos por mensaje, llamada o en tienda.
+        </p>
+    </div>
+
+    <div class="footer-right">
+        <h4>WhatsApp</h4>
+        <a href="https://wa.me/527731035285" target="_blank">+52 7731035285</a>
+
+        <h4>Correo electrónico</h4>
+        <a href="mailto:arteagabarrera@gmail.com">arteagabarrera@gmail.com</a>
+
+        <h4>Tienda física</h4>
+
+        <iframe 
+            src="https://www.google.com/maps?q=Universidad+Tecnológica+de+Tula-Tepeji&output=embed"
+            width="250" 
+            height="150" 
+            style="border:0; border-radius:10px; margin-top:10px;">
+        </iframe>
+    </div>
+</section>
+
+<div class="carrito-icono" id="iconoCarrito" onclick="toggleCarrito()">
+    🛒 <span id="contador">0</span>
+</div>
+
+<div class="carrito" id="carrito">
+    <h2>Carrito</h2>
+    <div id="items"></div>
+    <p class="total">Total: $<span id="total">0</span></p>
+    <button onclick="vaciarCarrito()" class="btn">Vaciar</button>
+</div>
+
+<script src="acce.js"></script>
+</body>
+</html>
